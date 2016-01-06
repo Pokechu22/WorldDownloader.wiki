@@ -2,7 +2,7 @@ The messages GUI allows choosing what types of messages are put into the chat.
 
 _For an explanation of each individual message type, see [[Chat messages]]._
 
-[[MessagesOptionsGUI.png]]
+[[MessageOptionsGUI.png]]
 
 <!-- Maybe I want to put headings on this page? -->
 
