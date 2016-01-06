@@ -1,6 +1,6 @@
 The Entities GUI allows controlling what entities are saved and also allows modifying entity track distances.
 
-[[Entities_GUI_image]]
+[[EntitiesGUI]]
 
 # Entity names and groups
 
@@ -49,7 +49,7 @@ To manually set ranges, you must set the mode to "User".  Then, the sliders will
 
 ## Range presets
 
-[[Entity_range_presets_GUI_image]]
+[[EntityRangePresetsGUI]]
 
 The range presets sub-gui allows reseting your user ranges to one of several built-in range options.  There are 3 options: vanilla minecraft's ranges (for vanilla servers and some Bukkit servers), the default spigot ranges (for spigot servers), and server ranges (for the servers that send range information).  The last option is only available on some servers.
 
