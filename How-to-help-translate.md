@@ -1,4 +1,4 @@
-As of 1.8d, World Downloader supports foreign language translations.  However, most languages don't have any translations yet.  This article explains how to submit translations. <!-- "This article"?  Not a good way of phrasing it. -->
+As of 1.8d, World Downloader supports foreign language translations.  However, most languages don't have any translations yet.  This article explains how to submit translations.
 
 # Creating translations
 
@@ -44,11 +44,9 @@ If you make modifications to the translations file while Minecraft is running, y
 
 *Obviously, if you're more familiar with GitHub or Git in general, there are other ways of doing this.  This is just one of the ways you can do this that should be easy if you're unfamiliar.*
 
-First off, you'll need to register a GitHub.com account.  <!-- Add a link to do this -->
+First off, you'll need to [register a free GitHub.com account](https://github.com/join).
 
-<!-- These steps are from memory; make sure that they are correct; also add images... -->
-
-Then, go to the [translations folder](https://github.com/Pokechu22/WorldDownloader/tree/master/src/assets/wdl/lang) in the project (where you originally got `en_US.lang`) and select "Create new file". <!-- Or is it "Fork this repo and create a new file? --> This will automatically "Fork" <!-- Link to help center --> the code and allow you to create your file.  Paste in the contents of your translations <!-- Does github have a direct file upload? -->, and then submit a pull request.
+Then, go to the [translations folder](https://github.com/Pokechu22/WorldDownloader/tree/master/src/assets/wdl/lang) in the project (where you originally got `en_US.lang`) and select "[New file](https://help.github.com/articles/creating-new-files/)".  This will automatically "[Fork](https://help.github.com/articles/about-forks/)" the code and allow you to create your file.  Paste in the contents of your translation file, and then submit a pull request.
 
 Once you've created a pull request, I will review it and then merge it into the main code.  The next time the mod is released, your translations will be included.  Congratulations!
 
