@@ -4,7 +4,7 @@ As of 1.8d, World Downloader supports foreign language translations.  However, m
 
 To get started with translating, you'll need to grab the current translation from [this folder](https://github.com/Pokechu22/WorldDownloader/tree/master/src/assets/wdl/lang).  Open one of those files (most likely, you'll want `en_US.lang`), then right-click on the "raw" button and select "Save target as".
 
-Rename this file to another one of the [[valid language file names]], and then start translating!
+Rename this file to another one of the valid language file names (the locale code found on [the Minecraft Wiki's list of language files](http://minecraft.gamepedia.com/I18n#Available_languages)), and then start translating!
 
 At the top of the language file is an introduction to the syntax used.  Basically, `%s` or `%d` is a piece of text that is later inserted - it will automatically be replaced as needed (either from something you translate later, or with a number, or with something that's already translated in normal Minecraft), and `%n` is a new line.  If you want to change the order of one of those pieces of text, you'll need to change `%s` with `%1$s` for the first one, `%2$s` for the second, etc. (you can reference the same one twice this way).
 
