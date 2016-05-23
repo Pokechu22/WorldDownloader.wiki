@@ -1,5 +1,5 @@
  * [[Getting started]]
- * [[How WorldDownloader works]]
+ * [[How World Downloader works]]
  * [[How to help translate]]
 
 # GUIs
