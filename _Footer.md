@@ -1,6 +1,6 @@
 Resources:
 
- * [Official forum thread for the World Downloader mod for Minecraft 1.8.9, 1.9.4, and 1.10](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2520465-worlddownloader-create-backups-of-your-builds-on)
+ * [Official forum thread for the World Downloader mod for Minecraft 1.8.9, 1.9.4, 1.10, 1.11, and 1.11.2](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2520465-worlddownloader-create-backups-of-your-builds-on)
  * [Wiki index](https://github.com/Pokechu22/WorldDownloader/wiki)
  * [Issue tracker](https://github.com/Pokechu22/WorldDownloader/issues)
 
