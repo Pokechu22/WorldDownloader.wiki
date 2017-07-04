@@ -2,7 +2,7 @@ As of 1.8d, World Downloader supports foreign language translations.  However, m
 
 # Creating translations
 
-To get started with translating, you'll need to grab the current translation from [this folder](https://github.com/Pokechu22/WorldDownloader/tree/master/src/assets/wdl/lang).  Open one of those files (most likely, you'll want `en_US.lang`), then right-click on the "raw" button and select "Save target as".
+To get started with translating, you'll need to grab the current translation from [this folder](https://github.com/Pokechu22/WorldDownloader/tree/v4/share/src/main/resources/assets/wdl/lang).  Open one of those files (most likely, you'll want `en_us.lang`), then right-click on the "raw" button and select "Save target as".
 
 Rename this file to another one of the valid language file names (the locale code found on [the Minecraft Wiki's list of language files](http://minecraft.gamepedia.com/I18n#Available_languages)), and then start translating!
 
@@ -46,7 +46,7 @@ If you make modifications to the translations file while Minecraft is running, y
 
 First off, you'll need to [register a free GitHub.com account](https://github.com/join).
 
-Then, go to the [translations folder](https://github.com/Pokechu22/WorldDownloader/tree/master/src/assets/wdl/lang) in the project (where you originally got `en_US.lang`) and select "[New file](https://help.github.com/articles/creating-new-files/)".  This will automatically "[Fork](https://help.github.com/articles/about-forks/)" the code and allow you to create your file.  Paste in the contents of your translation file, and then submit a pull request.
+Then, go to the [translations folder](https://github.com/Pokechu22/WorldDownloader/tree/v4/share/src/main/resources/assets/wdl/lang) in the project (where you originally got `en_us.lang`) and select "[New file](https://help.github.com/articles/creating-new-files/)".  This will automatically "[Fork](https://help.github.com/articles/about-forks/)" the code and allow you to create your file.  Paste in the contents of your translation file, and then submit a pull request.
 
 Once you've created a pull request, I will review it and then merge it into the main code.  The next time the mod is released, your translations will be included.  Congratulations!
 
