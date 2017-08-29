@@ -1,6 +1,10 @@
-As of 1.8d, World Downloader supports foreign language translations.  However, most languages don't have any translations yet.  This article explains how to submit translations.
+World Downloader supports foreign language translations.  However, most languages don't have any translations yet.  This article explains how to submit translations.
 
 # Creating translations
+
+You can use [this web app](http://mc.lunatri.us/translate?src=https://raw.githubusercontent.com/pokechu22/WorldDownloader/v4/share/src/main/resources/assets/wdl/lang/en_us.lang) to easily work on translations.  To export the file, use the Generate button.
+
+## Old method
 
 To get started with translating, you'll need to grab the current translation from [this folder](https://github.com/Pokechu22/WorldDownloader/tree/v4/share/src/main/resources/assets/wdl/lang).  Open one of those files (most likely, you'll want `en_us.lang`), then right-click on the "raw" button and select "Save target as".
 
