@@ -6,7 +6,7 @@
 
 *Various screens that are used in the mod*
 
- * <!-- Root GUI: Ingame menu / base WDL guis? -->
+ <!-- * Root GUI: Ingame menu / base WDL guis? -->
  * [[Backup GUI]]
  * [[Entities GUI]]
  * [[Generator options GUI]]
